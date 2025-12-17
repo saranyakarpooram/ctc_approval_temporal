@@ -1,0 +1,22 @@
+[project]
+name = "ctc-approval-temporal"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Saranya759",email = "mail2ksaranya@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi (>=0.124.2,<0.125.0)",
+    "tortoise-orm (>=0.25.1,<0.26.0)",
+    "uvicorn (>=0.38.0,<0.39.0)",
+    "temporalio (>=1.20.0,<2.0.0)",
+    "psycopg[binary] (>=3.3.2,<4.0.0)",
+    "pydantic (>=2.12.5,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
